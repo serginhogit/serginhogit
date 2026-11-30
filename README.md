@@ -50,14 +50,6 @@ Soy un desarrollador apasionado por el diseño de arquitecturas de datos, el des
 
 ---
 
-### 🚀 Proyectos Destacados
-
-| Proyecto | Descripción | Enlace |
-| :--- | :--- | :--- |
-| **🌐 Portafolios Web** | Sitio web personal desplegado en Cloudflare Workers donde recopilo mi trayectoria y proyectos. | [Ver web](https://portafolios.pradedagajardosergio.workers.dev/) · [Repo](https://github.com/serginhogit/Portafolios) |
-| **🐳 DockerStacksServer** | Colección de stacks y configuraciones para despliegue de servicios autoalojados con Docker. | [Ver repo](https://github.com/serginhogit/DockerStacksServer) |
-
----
 
 ### 📊 Estadísticas de GitHub
 
